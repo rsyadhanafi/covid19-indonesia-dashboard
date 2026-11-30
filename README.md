@@ -25,6 +25,18 @@ Aplikasi web berbasis Streamlit untuk melihat sebaran kasus terkonfirmasi, angka
 ├── app.py
 ├── requirements.txt
 └── README.md
+```
 
 ## Cara Menjalankan
+1. Clone Repository:
+``git clone [https://github.com/rsyadhanafi/covid19-indonesia-dashboard.git](https://github.com/rsyadhanafi/covid19-indonesia-dashboard.git)
+cd covid19-indonesia-dashboard``
+
+2. Install library yang dibutuhkan (pandas, matplotlib, seaborn, streamlit):
+``pip install -r requirements.txt``
+
+3. Jalankan Streamlit
+``streamlit run app.py``
+
+
 
